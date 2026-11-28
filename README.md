@@ -139,7 +139,6 @@ This is a course project, so some parts are simplified:
 
 | Name | ID |
 |---|---|
-| Hasibur Rahman Rahim | 22-47044-1 |
 | Ahnaf Hasan | 23-53376-3 |
 | MD Fatin Hasnat Patwary | 23-53353-3 |
 | Tarikul Islam Joy | 23-53237-3 |
